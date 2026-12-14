@@ -5,7 +5,7 @@
 # Optional: bubblewrap enchant geoclue lcms2 libavif libjxl libmanette libnotify xdg-dbus-proxy
 
 name=webkitgtk
-version=2.54.3
+version=2.54.4
 release=mix-1
 source=(https://webkitgtk.org/releases/webkitgtk-$version.tar.xz)
 
@@ -33,6 +33,7 @@ build() {
     -D CMAKE_CXX_FLAGS_RELEASE="${CXXFLAGS} -DNDEBUG -ffat-lto-objects -fcf-protection=none" \
     -D CMAKE_C_FLAGS_RELEASE="${CFLAGS} -DNDEBUG -ffat-lto-objects -fcf-protection=none" \
     -D CMAKE_SKIP_RPATH=ON \
+    -D CMAKE_DISABLE_PRECOMPILE_HEADERS=ON \
     -D PORT=GTK \
     -D USE_GTK4=OFF \
     -D ENABLE_MINIBROWSER=ON \
