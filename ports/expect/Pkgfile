@@ -2,15 +2,17 @@
 
 name=expect
 version=5.45.4
-release=mix-3
+release=mix-4
 source=(https://prdownloads.sourceforge.net/expect/expect$version.tar.gz
-  https://www.linuxfromscratch.org/patches/lfs/development/expect-$version-gcc15-1.patch)
+  https://www.linuxfromscratch.org/patches/lfs/development/expect-$version-tcl9-1.patch)
+  #https://www.linuxfromscratch.org/patches/lfs/development/expect-$version-gcc15-1.patch
 
 build() {
   cd $name$version
   unset CONFIG_SITE
 
-  patch -Np1 -i ../expect-$version-gcc15-1.patch
+  #patch -Np1 -i ../expect-$version-gcc15-1.patch
+  patch -Np1 -i ../expect-$version-tcl9-1.patch
 
   ./configure --prefix=/usr \
     --enable-shared \
