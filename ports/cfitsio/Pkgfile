@@ -1,12 +1,12 @@
 # Description: Flexible Image Transport System
-# URL: http://heasarc.gsfc.nasa.gov/docs/software/fitsio/fitsio.html
+# URL: https://heasarc.gsfc.nasa.gov/docs/software/fitsio/fitsio.html
 # Maintainer: Daryl Fonseca-Holt, wyatt at prairieturtle dot ca
 # Depends on:
 
 name=cfitsio
-version=4.6.4
+version=4.8.0
 release=1
-source=(http://heasarc.gsfc.nasa.gov/FTP/software/fitsio/c/$name-$version.tar.gz)
+source=(https://heasarc.gsfc.nasa.gov/FTP/software/fitsio/c/$name-$version.tar.gz)
 
 build() {
 	cd $name-$version
